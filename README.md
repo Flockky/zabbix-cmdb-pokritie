@@ -1,0 +1,1 @@
+# zabbix-cmdb-pokritie
